@@ -61,6 +61,21 @@
     "updated": "2026-12-04"
   },
   {
+    "slug": "chandra-shekhar",
+    "name": "Chandra Shekhar",
+    "designation": "Assistant professor",
+    "department": "Computer Application",
+    "degrees": [
+      "MCA, MNNIT Allahabad"
+    ],
+    "experience": [
+      "Assistant Professor, VGU Jaipur, 2026 - Present"
+    ],
+    "intro": "Passionate about teaching, mentoring students, and promoting practical learning and technical skills.",
+    "photo": "faculty/chandra-shekhar/photo.jpg?v=1796377994875",
+    "updated": "2026-12-04"
+  },
+  {
     "slug": "dr-manoj-kumar-tiwari",
     "name": "Dr.Manoj Kumar Tiwari",
     "designation": "Assistant Professor",
