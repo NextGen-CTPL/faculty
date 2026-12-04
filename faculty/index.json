@@ -17,6 +17,25 @@
     "updated": "2026-12-04"
   },
   {
+    "slug": "dr-manoj-kumar-tiwari",
+    "name": "Dr.Manoj Kumar Tiwari",
+    "designation": "Assistant Professor",
+    "department": "Computer Science Application",
+    "degrees": [
+      "PhD in Computer Science (2023)",
+      "MTech in Computer Science(2015)",
+      "MCA (2010)"
+    ],
+    "experience": [
+      "Assistant Professor in Vivekananda Global University January 2026 to Till date",
+      "Professor in CSE Department at Arya College of Engineering & IT February 2025 to January 2026.",
+      "Assistant Professor in Department of Computer Applications at JECRC University Jaipur from 2020 to 2025."
+    ],
+    "intro": "Dr. Manoj Kumar Tiwari  currently working at  Vivekananda Global University joined  on 7 January 2026 as an Assistant Professor in the Department of Computer Science and Applications. He holds a Ph.D. in Computer Science and Engineering and has developed a strong foundation in both theoretical and applied aspects of computing. His academic and research experience spans key areas of modern computer science, with a particular focus on emerging technologies, enabling him to contribute effectively to teaching, research, and academic development within the university.",
+    "photo": "faculty/dr-manoj-kumar-tiwari/photo.jpg?v=1796373482362",
+    "updated": "2026-12-04"
+  },
+  {
     "slug": "fgv-n",
     "name": "fgv n",
     "designation": "dffc vb",
