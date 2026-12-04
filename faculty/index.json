@@ -1,5 +1,20 @@
 [
   {
+    "slug": "alka-pathania",
+    "name": "Alka Pathania",
+    "designation": "Assistant Professor",
+    "department": "Computer Science and engineering",
+    "degrees": [
+      "MSC Data Science and Artificial Intelligence (2024)"
+    ],
+    "experience": [
+      "Assistant Professor (Sept 2024 - Till present)"
+    ],
+    "intro": "An enthusiastic and dedicated Computer Science and Engineering professional with experience in teaching undergraduate and postgraduate students. Currently working as an Assistant Professor at AP Goyal Shimla University, with expertise in Computer Science, Data Science, Artificial Intelligence, and Machine Learning. Skilled in delivering theoretical and practical sessions, developing course materials, conducting assessments, mentoring students, and coordinating academic activities. Committed to creating an interactive learning environment and promoting students' technical knowledge, practical skills, and professional development.",
+    "photo": "",
+    "updated": "2026-12-04"
+  },
+  {
     "slug": "dr-ananya-rao",
     "name": "Dr. Ananya Rao",
     "designation": "Associate Professor",
