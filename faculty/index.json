@@ -95,6 +95,25 @@
     "updated": "2026-12-04"
   },
   {
+    "slug": "dr-lucky-parashar",
+    "name": "Dr. Lucky Parashar",
+    "designation": "Assistant Professor",
+    "department": "Journalism and Mass Communication",
+    "degrees": [
+      "Ph.D In Journalism and Mass Communication 2025",
+      "LL.B 2021",
+      "MJMC in 2018",
+      "B.sc in 2016"
+    ],
+    "experience": [
+      "Assistant Professor at MJRP university for 2 Years.",
+      "Guest Faculty at Haridev Joshi University of Journalism and Mass communication, Jaipur"
+    ],
+    "intro": "Assistant Professor with background in Journalism and Mass Communication. Experienced in teaching Hindi and academic work, with interest in digital media, new media, and online / distance learning.",
+    "photo": "faculty/dr-lucky-parashar/photo.jpg?v=1796377194985",
+    "updated": "2026-12-04"
+  },
+  {
     "slug": "madhavi-sharma",
     "name": "Madhavi Sharma",
     "designation": "Assistant Professor",
