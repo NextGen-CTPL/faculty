@@ -1,0 +1,27 @@
+{
+  "slug": "mr-yogesh-banyal",
+  "name": "Mr. Yogesh Banyal",
+  "designation": "Assistant Professor",
+  "department": "Computer Science",
+  "degrees": [
+    "Ph.D. in Computer Science – Pursuing, Chandigarh University",
+    "Master of Technology (M.Tech.) in Computer Science – Himachal Pradesh University, 2018",
+    "Post Graduate Diploma in Advanced Computing (PG-DAC) – Sunbeam Institute of Information Technology, 2011",
+    "Bachelor of Technology (B.Tech.) in Information Technology – Himachal Pradesh University, 2010"
+  ],
+  "experience": [
+    "Head of Department, School of Computer Science & Engineering – APG Shimla University (APG NextGen), Shimla (June 2025 – Present)",
+    "Academic Partner – Vivekananda Global University (Online), NextGen Online Courses (March 2024 – Present)",
+    "Assistant Professor – Bahra University, Solan (September 2024 – September 2025)",
+    "Assistant Professor – DIT University, Dehradun (March 2024 – August 2024)",
+    "Assistant Professor – Chandigarh University, Kharar (November 2022 – February 2024)",
+    "Assistant Professor – APG Shimla University, Shimla (October 2021 – November 2022)",
+    "Senior Test Engineer – Testing Xperts Pvt. Ltd., Chandigarh (September 2020 – March 2021)",
+    "SAP HR Consultant – Future Focus Infotech Pvt. Ltd., Shimla (June 2018 – June 2020)",
+    "QA Engineer – Cybage Software Pvt. Ltd., Pune (November 2011 – September 2014)",
+    "Project Associate – National Informatics Centre (NIC), Shimla (September 2010 – January 2011)"
+  ],
+  "intro": "I am an academician in Computer Science and Engineering with teaching interests spanning core computing subjects, Artificial Intelligence, Machine Learning, and Cloud Computing. My research interests include Artificial Intelligence and Machine Learning, Blockchain Technology, Cloud Computing, and Quantum Computing, with a focus on emerging technologies, practical applications, and innovative solutions to real-world challenges.",
+  "photo": "faculty/mr-yogesh-banyal/photo.jpg?v=1796373789257",
+  "updated": "2026-12-04"
+}
