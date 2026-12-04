@@ -82,6 +82,23 @@
     "updated": "2026-12-04"
   },
   {
+    "slug": "mr-shubham-chauhan",
+    "name": "Mr. Shubham Chauhan",
+    "designation": "Assistant Professor",
+    "department": "Computer Science and Engineering",
+    "degrees": [
+      "Ph.D. in Computer Science and Engineering (Pursuing) – Shoolini University (July 2026 – Present)",
+      "M.Tech in Computer Science and Engineering – Shoolini University (2025)",
+      "B.Tech in Computer Science and Engineering – APG Shimla University (2021)"
+    ],
+    "experience": [
+      "Assistant Professor, APG Shimla University, Shimla, Himachal Pradesh (July 2025 – Present)"
+    ],
+    "intro": "I am an Assistant Professor in the Department of Computer Science and Engineering at APG Shimla University, with a strong passion for teaching, research, and technological innovation. My academic expertise spans Python Programming, Web Development, Data Structures and Algorithms, Database Management Systems, Artificial Intelligence, Machine Learning, and Generative AI. I believe in bridging the gap between theoretical concepts and practical applications by encouraging students to develop problem-solving abilities, explore emerging technologies, and transform innovative ideas into real-world solutions.\n\nI completed my M.Tech in Computer Science and Engineering from Shoolini University with an outstanding CGPA of 9.20 and my B.Tech from APG Shimla University. I have co-authored four research publications in reputed Springer and IEEE publications, covering areas such as Generative AI, Cloud Computing, and Machine Learning. My postgraduate research focused on the comparative analysis of machine learning models for Electric Vehicle charging demand forecasting using ARIMA, LSTM, XGBoost, and hybrid approaches.\n\nCurrently, I am pursuing a Ph.D. in Computer Science and Engineering at Shoolini University, which I commenced in July 2026. My broader research interests include Artificial Intelligence, Generative AI, Large Language Models (LLMs), Machine Learning, Internet of Things (IoT), and AI applications in Healthcare. I aspire to contribute to academic excellence, interdisciplinary research, and technological innovation while continuously exploring emerging advancements in Computer Science and developing solutions that create meaningful real-world impact.",
+    "photo": "faculty/mr-shubham-chauhan/photo.jpg?v=1796373912963",
+    "updated": "2026-12-04"
+  },
+  {
     "slug": "mr-yogesh-banyal",
     "name": "Mr. Yogesh Banyal",
     "designation": "Assistant Professor",
