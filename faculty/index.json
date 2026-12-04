@@ -79,6 +79,21 @@
     "updated": "2026-12-04"
   },
   {
+    "slug": "rajesh-debnath",
+    "name": "Rajesh Debnath",
+    "designation": "Assistant Professor",
+    "department": "Computer Science and Engineering",
+    "degrees": [
+      "Integrated B.Tech-M.Tech in Computer Science and Engineering, Lovely Professional University, Phagwara, Punjab."
+    ],
+    "experience": [
+      "Corporate, eClerx - July 2025 to Jun 2026"
+    ],
+    "intro": "As an Assistant Professor at APG Shimla University, I believe that teaching goes far beyond imparting knowledge—it is about inspiring curiosity and teaching students how to think critically about the world around them. With Cyber Security as a specialization, and keen interest in progress of AI. I'm interested in exploring how the technology of tomorrow is shaped.",
+    "photo": "faculty/rajesh-debnath/photo.jpg?v=1796372961933",
+    "updated": "2026-12-04"
+  },
+  {
     "slug": "dr-sandeep-kumar",
     "name": "Dr. SANDEEP KUMAR",
     "designation": "Associate Professor",
