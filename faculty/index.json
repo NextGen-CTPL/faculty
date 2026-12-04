@@ -351,6 +351,27 @@
     "updated": "2026-12-04"
   },
   {
+    "slug": "dr-praveen-singh-tomar",
+    "name": "Dr. PRAVEEN SINGH TOMAR",
+    "designation": "Assistant Professor",
+    "department": "Computer Science and Engineering",
+    "degrees": [
+      "Phd in Computer Science and Engineering in 2025"
+    ],
+    "experience": [
+      "Assistant Professor, Vivekanand Global University (Jaipur): Leading teaching and research in Computer Science and Engineering since September 2026.",
+      "Assistant Professor, Parul University (Vadodara): Taught core Computer Science, AI/ML, and Data Science courses while handling key academic coordination roles from September 2024 to September 2026.",
+      "Assistant Professor, SAM Global University (Bhopal): Delivered undergraduate and postgraduate instruction in computer science and emerging technologies from September 2023 to August 2024.",
+      "Assistant Professor, Patel Engineering College: Spent over eleven years teaching programming, DBMS, and software systems while mentoring student projects from August 2009 to November 2020.",
+      "Computer Faculty, Sri SAI (Bhopal): Taught foundational computer science and programming courses from June 2007 to June 2009.",
+      "Visiting Faculty, Extol College (Bhopal): Delivered specialized guest lectures and coursework in computer applications from August 2005 to December 2006.",
+      "Executive Manager cum Faculty, Charllote Infotech Pvt. Ltd.: Managed IT operations, software training, and technical instruction from August 2004 to December 2007."
+    ],
+    "intro": "Dr. Praveen Singh Tomar\nAssistant Professor | Department of Computer Science and Applications\nDr. Praveen Singh Tomar joined Vivekananda Global University, Jaipur, on 10 September 2026 as an Assistant Professor in the Department of Computer Science and Applications. He holds a Ph.D. in Computer Science and Engineering, an M.Tech. in Software Systems, and an MCA. Previously, he served in various academic and administrative capacities at Parul University (Vadodara), SAM Global University (Bhopal), and Patel Engineering College, contributing extensively to curriculum development, student mentoring, and institutional growth.\nHis core expertise and teaching areas include Artificial Intelligence, Machine Learning, Deep Learning, Data Science, and Python Programming. Dr. Tomar’s research focuses on applying AI and predictive analytics to healthcare, precision agriculture, and educational technologies. His notable publications cover heart disease detection, crop yield optimization, and neural network-based image compression, alongside multiple published patents in AI–IoT learning analytics and real-time cardiovascular disease detection. He is also the author of the 2026 book Machine Learning & Generative Intelligence: Advance Approach to Smart Automation.\nA lifetime member of the Indian Society for Technical Education (ISTE), Dr. Tomar is dedicated to research-driven, practical education that prepares industry-ready professionals.",
+    "photo": "faculty/dr-praveen-singh-tomar/photo.jpg?v=1796376639650",
+    "updated": "2026-12-04"
+  },
+  {
     "slug": "dr-rajeev-kumar-yadav",
     "name": "Dr. Rajeev Kumar Yadav",
     "designation": "Assistant Professor",
