@@ -144,6 +144,31 @@
     "updated": "2026-12-04"
   },
   {
+    "slug": "dr-gyan-prabhakar",
+    "name": "Dr Gyan Prabhakar",
+    "designation": "",
+    "department": "Computer Science and Applications",
+    "degrees": [
+      "Ph.D. in Electronics Engineering (VLSI Design) (2020)",
+      "M.Tech in Microelectronics? VLSI Design 2010"
+    ],
+    "experience": [
+      "Associate Professor, Dept. of CSE — Vivekanand Global University, Jaipur (NAAC A+) — July 2025 to Present",
+      "Assistant Professor, Dept. of CSE — Sanskriti University, Mathura — May 2025 to July 2025 (~2 months)",
+      "Faculty of Engineering, Dept. of ECE — BBAU (Central University), Lucknow — April 2021 to April 2025 (4",
+      "years)",
+      "Teaching/Research Fellow, Dept. of ECE — KNIT Sultanpur (Govt. College); TEQIP-II World Bank Fellowship",
+      "— April 2014 to April 2019 (5.2 years)",
+      "Assistant Professor & Head of Department (HOD), ECE — Saroj Institute of Technology & Management,",
+      "Lucknow — July 2010 to April 2014 (3.9 years)",
+      "Senior Engineer — Tata Sky Ltd., Noida — March 2006 to April 2008 (2.1 years)",
+      "Site Engineer — Singh Techno Associates (Reliance Communications) — March 2005 to March 2006 (1 year)"
+    ],
+    "intro": "I am currently serving as an Associate Professor at Vivekananda Global University, Jaipur, where I also handleseveral additionalresponsibilities including Research Coordinator, TDP Coordinator, Class Mentor, and organizer for FDPs, seminars, and academic activities.\n\nKnown for my hard work, dedication, and timely completion of assigned tasks, I consistently receive positive feedback from my students. My Ph.D. from Dr. A.P.J. Abdul Kalam Technical University (AKTU), Lucknow, and an M.Tech in Microelectronics from Panjab\n\nUniversity, Chandigarh. My undergraduate engineering degree (B.Tech equivalent) was completed at UIET, CSJM University Campus.\n\nWith over 10 years of teaching experience as an Assistant Professor and Teaching Fellow, along with 3 years of industry experience at Tata and Reliance in team management and supervision, I bring a strong combination of academic grounding and industrial exposure.",
+    "photo": "faculty/dr-gyan-prabhakar/photo.jpg?v=1796382463025",
+    "updated": "2026-12-04"
+  },
+  {
     "slug": "dr-harsh-tomer",
     "name": "Dr. Harsh Tomer",
     "designation": "Assistant Professor",
