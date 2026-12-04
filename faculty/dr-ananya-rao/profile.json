@@ -1,0 +1,17 @@
+{
+  "slug": "dr-ananya-rao",
+  "name": "Dr. Ananya Rao",
+  "designation": "Associate Professor",
+  "department": "Computer Science",
+  "degrees": [
+    "Ph.D. in Computer Science (2014)",
+    "M.Tech in Software Engineering (2009)"
+  ],
+  "experience": [
+    "Associate Professor — 2018 to present",
+    "Assistant Professor — 2014 to 2018"
+  ],
+  "intro": "SAMPLE PROFILE — delete the faculty/dr-ananya-rao folder and this entry in faculty/index.json. I teach data structures and machine learning.",
+  "photo": "",
+  "updated": "2026-12-04"
+}

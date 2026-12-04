@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Add Faculty Profile</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <p class="eyebrow"><a href="index.html">&larr; Back to all faculty</a></p>
+      <h1>Add / update your profile</h1>
+      <p class="lede">Your details are saved to the website's GitHub repository and appear on the faculty page within 1–2 minutes. To update your profile, submit again with the same name.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <form id="form" class="form" novalidate>
+      <div class="photo-pick">
+        <div id="preview" class="avatar large">?</div>
+        <label class="btn secondary">
+          Choose photo
+          <input id="photo" type="file" accept="image/*" hidden>
+        </label>
+        <small>JPG or PNG. It is resized automatically.</small>
+      </div>
+
+      <div class="fields">
+        <label>Full name *
+          <input id="name" required placeholder="Dr. Ananya Rao">
+        </label>
+        <div class="row">
+          <label>Designation
+            <input id="designation" placeholder="Associate Professor">
+          </label>
+          <label>Department
+            <input id="department" placeholder="Computer Science">
+          </label>
+        </div>
+        <label>Degrees <small>(one per line)</small>
+          <textarea id="degrees" rows="3" placeholder="Ph.D. in Computer Science (2014)&#10;M.Tech in Software Engineering (2009)"></textarea>
+        </label>
+        <label>Experience <small>(one per line)</small>
+          <textarea id="experience" rows="3" placeholder="Associate Professor, ABC College — 2018 to present&#10;Assistant Professor, XYZ Institute — 2014 to 2018"></textarea>
+        </label>
+        <label>Brief profile *
+          <textarea id="intro" rows="5" required placeholder="A few sentences about your teaching and research interests."></textarea>
+        </label>
+
+        <details id="key-box" class="key-box">
+          <summary>Access key</summary>
+          <p>Ask your website administrator for the access key. It is remembered on this device after the first time.</p>
+          <input id="token" type="password" autocomplete="off" placeholder="github_pat_…">
+        </details>
+
+        <button id="submit" class="btn" type="submit">Save profile</button>
+        <p id="msg" class="msg" role="status"></p>
+      </div>
+    </form>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="add.js"></script>
+</body>
+</html>

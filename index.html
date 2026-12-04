@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Our Faculty</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <!-- Change this to your institution's name -->
+      <p class="eyebrow">Your College Name</p>
+      <h1>Our Faculty</h1>
+      <p class="lede">Meet the people who teach, mentor and research with our students.</p>
+      <div class="actions">
+        <input id="search" type="search" placeholder="Search by name, department or degree…" aria-label="Search faculty">
+        <a class="btn" href="add.html">+ Add / update profile</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <p id="status" class="status">Loading faculty…</p>
+    <section id="grid" class="grid" aria-live="polite"></section>
+  </main>
+
+  <dialog id="profile">
+    <button class="close" aria-label="Close">&times;</button>
+    <div class="profile-head">
+      <div id="p-photo" class="avatar large"></div>
+      <div>
+        <h2 id="p-name"></h2>
+        <p id="p-role" class="role"></p>
+      </div>
+    </div>
+    <p id="p-intro" class="intro"></p>
+    <h3 id="p-deg-h">Degrees</h3>
+    <ul id="p-degrees"></ul>
+    <h3 id="p-exp-h">Experience</h3>
+    <ul id="p-experience"></ul>
+  </dialog>
+
+  <footer class="wrap footer">Faculty profiles are stored in this site's GitHub repository.</footer>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
