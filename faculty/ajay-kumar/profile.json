@@ -1,0 +1,16 @@
+{
+  "slug": "ajay-kumar",
+  "name": "Ajay Kumar",
+  "designation": "Assistant Professor",
+  "department": "Computer Science and Applications",
+  "degrees": [
+    "Phd pursuing"
+  ],
+  "experience": [
+    "Assistant Professor, University Commerce College Jaipur 2016-2019",
+    "Research Scholar, MLSU Udaipur 2019-2026"
+  ],
+  "intro": "I am an academician, researcher, and computer science professional with expertise in Artificial Intelligence, Machine Learning, Data Science, and Quantum Computing. I am currently working as an Assistant Professor at Vivekananda Global University (VGU), Jaipur, Rajasthan.\n\nI hold a BCA and MCA degree from the University of Rajasthan, Jaipur, and have qualified UGC-NET/JRF (2022) and HTET (2023). I have completed my Ph.D. in Computer Science with research focused on “Machine Learning-Based Model for Detecting Fraudulent Credit Card Transactions.",
+  "photo": "faculty/ajay-kumar/photo.jpg?v=1796374292816",
+  "updated": "2026-12-04"
+}
