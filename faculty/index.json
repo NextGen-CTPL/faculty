@@ -90,6 +90,26 @@
     "updated": "2026-12-04"
   },
   {
+    "slug": "dr-bhupendra-kumar-soni",
+    "name": "Dr.Bhupendra kumar soni",
+    "designation": "Professor",
+    "department": "Computer Science and Applications",
+    "degrees": [
+      "Ph.D in ECE (2019: Comparative Study of Different Routing Algorithms for NoC Topologies and Their Power Estimation)",
+      "M.Tech Micro Electronics and VLSI Design92009)"
+    ],
+    "experience": [
+      "Professor- December-2025, Vivekananda Global University, Jaipur to Present",
+      "Professor-May 2024 to November 2025 Arya College of Engg. & IT, Jaipur",
+      "Associate Professor- May 2022 to April 2024, Geetanjali Institute of Technical Studies, Udaipur",
+      "Associate Professor-Sep 2020 – April 2022,Bal Krishna Institute of Technology, Kota",
+      "Associate Professor -Sep 2010 – August 2020,R. N. Modi Engg. College, Kota"
+    ],
+    "intro": "Dr. Bhupendra Kumar Soni is an accomplished academician and researcher with over 20 years of experience in Electronics, VLSI Design, and Computer Science. He holds a Ph.D. in Electronics and Communication Engineering, specializing in Network-on-Chip (NoC) routing algorithms and power estimation, and an M.Tech. in Microelectronics and VLSI Design. His research focuses on NoC architectures, routing algorithms, signal processing, and emerging computing technologies. He has contributed to Scopus-indexed book chapters, research publications, patents, and copyrights. He has also evaluated Ph.D. theses and delivered expert lectures. His work emphasizes VLSI research, technological innovation, and interdisciplinary academic development.",
+    "photo": "faculty/dr-bhupendra-kumar-soni/photo.jpg?v=1796381624137",
+    "updated": "2026-12-04"
+  },
+  {
     "slug": "dr-manoj-kumar-tiwari",
     "name": "Dr.Manoj Kumar Tiwari",
     "designation": "Assistant Professor",
