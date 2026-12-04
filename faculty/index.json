@@ -597,6 +597,23 @@
     "updated": "2026-12-04"
   },
   {
+    "slug": "siddharth-jain",
+    "name": "Siddharth Jain",
+    "designation": "Assistant Professor",
+    "department": "Computer Science and Applications",
+    "degrees": [
+      "BCA in Computer Application in 2022",
+      "MCA in Computer Applications in 2024",
+      "M.Tech in Computer Science currently Pursuing in 2026"
+    ],
+    "experience": [
+      "Assistant Professor, VGU Jaipur, July 2026 - Present"
+    ],
+    "intro": "An enthusiastic and dedicated Assistant Professor in Computer Science with a passion for teaching and research. Skilled in programming, computer fundamentals, and emerging technologies. Committed to delivering quality education and enhancing students’ technical and problem-solving skills. Focused on practical learning, academic excellence, and continuous professional development.",
+    "photo": "faculty/siddharth-jain/photo.jpg?v=1796379112544",
+    "updated": "2026-12-04"
+  },
+  {
     "slug": "vinay-kumar-pant",
     "name": "Vinay Kumar Pant",
     "designation": "Assistant Professor",
