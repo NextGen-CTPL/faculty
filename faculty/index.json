@@ -652,6 +652,26 @@
     "updated": "2026-12-04"
   },
   {
+    "slug": "dr-raghavendra-patidar",
+    "name": "Dr. Raghavendra Patidar",
+    "designation": "Professor",
+    "department": "Computer Science & Applications",
+    "degrees": [
+      "Ph.D. in Electronics and Communication Engineering (2018)"
+    ],
+    "experience": [
+      "Professor in Computer Science & Application Department at VGU, Jaipur since 25 Nov.2025",
+      "Professor in ECE at ACEIT, Jaipur, August 2023 to November 2025.",
+      "IQAC Coordinator, NBA Coordinator & HoD  at GIT, Jaipur, from July 2012 to July 2023.",
+      "Dean Examination at MITRC, Alwar, from Jan 2011 to July 2012.",
+      "Reader and  Sr.Lecturer at MAIET, Jaipur from Aug 2005 to Dec. 2010.",
+      "Lecturer at SIT, Jaipur,From June 2004 to Aug 2005."
+    ],
+    "intro": "I am presently working as a Professor in the Department of Computer Science and Applications (CSA), Vivekananda Global University (VGU), Jaipur, Rajasthan. I have extensive experience in teaching, research, academic administration, curriculum development, student mentoring, and institutional academic activities.\nI have been actively involved in various academic and administrative responsibilities, including departmental coordination, examination management, faculty coordination, academic quality enhancement, accreditation activities, and outcome-based education. I am actively associated with NBA accreditation and quality assurance initiatives, contributing to the preparation, coordination, documentation, and implementation of academic quality standards.\nMy research interests include optical communication, High Frequency Communication and Advanced Communication Technologies. \nI have been actively engaged in research publications, academic collaborations, technical activities, workshops, Faculty Development Programmes, and student development initiatives. I am also involved in guiding and mentoring students in research projects, technical innovations, and academic pursuits.\n\nWith his experience in academic, research, and institutional administration, he has been contributing to teaching excellence, research advancement, academic quality enhancement, and the overall development of higher education institutions.",
+    "photo": "faculty/dr-raghavendra-patidar/photo.jpg?v=1796399589872",
+    "updated": "2026-12-04"
+  },
+  {
     "slug": "dr-rajeev-kumar-yadav",
     "name": "Dr. Rajeev Kumar Yadav",
     "designation": "Assistant Professor",
