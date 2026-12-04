@@ -197,6 +197,23 @@
     "updated": "2026-12-04"
   },
   {
+    "slug": "mr-yatin-khandagiri",
+    "name": "MR YATIN KHANDAGIRI",
+    "designation": "ASSISTANT PROFESSOR",
+    "department": "COMPUTER SCIENCE AND APPLICATIONS",
+    "degrees": [
+      "M.Tech in Artificial Intelligence – Netaji Subhas University of Technology (NSUT), Delhi (2023–2025)",
+      "B.Tech in Computer Science & Engineering – Sambalpur University (2018–2022)"
+    ],
+    "experience": [
+      "Assistant Professor – Vivekananda Global University (VGU), Jaipur (August 2026 – Present)",
+      "Teaching and academic experience in artificial intelligence, fundamentals of data science, big data & Hadoop, and cloud operations."
+    ],
+    "intro": "Yatin Khandagiri is an assistant professor at Vivekananda Global University, Jaipur. He holds an M.Tech in Artificial Intelligence from Netaji Subhas University of Technology (NSUT), Delhi, and a B.Tech in Computer Science and Engineering. His academic interests include artificial intelligence, machine learning, data science, big data analytics, cloud computing, and emerging technologies. He is passionate about teaching, research, curriculum development, and mentoring students in practical technology applications.",
+    "photo": "faculty/mr-yatin-khandagiri/photo.jpg?v=1796379890590",
+    "updated": "2026-12-04"
+  },
+  {
     "slug": "mr-rajesh-debnath",
     "name": "Mr. Rajesh Debnath",
     "designation": "Assistant Professor",
