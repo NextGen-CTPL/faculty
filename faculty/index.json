@@ -146,11 +146,12 @@
   {
     "slug": "dr-gyan-prabhakar",
     "name": "Dr Gyan Prabhakar",
-    "designation": "",
+    "designation": "Associate Professor",
     "department": "Computer Science and Applications",
     "degrees": [
-      "Ph.D. in Electronics Engineering (VLSI Design) (2020)",
-      "M.Tech in Microelectronics? VLSI Design 2010"
+      "Ph.D., Electronics Engineering (VLSI Design) — Dr. A.P.J. Abdul Kalam Technical University (AKTU),",
+      "Lucknow; Institute: KNIT Sultanpur",
+      "M.Tech., Microelectronics (VLSI Design) — Panjab University, Chandigarh (Central Govt.)"
     ],
     "experience": [
       "Associate Professor, Dept. of CSE — Vivekanand Global University, Jaipur (NAAC A+) — July 2025 to Present",
@@ -164,8 +165,8 @@
       "Senior Engineer — Tata Sky Ltd., Noida — March 2006 to April 2008 (2.1 years)",
       "Site Engineer — Singh Techno Associates (Reliance Communications) — March 2005 to March 2006 (1 year)"
     ],
-    "intro": "I am currently serving as an Associate Professor at Vivekananda Global University, Jaipur, where I also handleseveral additionalresponsibilities including Research Coordinator, TDP Coordinator, Class Mentor, and organizer for FDPs, seminars, and academic activities.\n\nKnown for my hard work, dedication, and timely completion of assigned tasks, I consistently receive positive feedback from my students. My Ph.D. from Dr. A.P.J. Abdul Kalam Technical University (AKTU), Lucknow, and an M.Tech in Microelectronics from Panjab\n\nUniversity, Chandigarh. My undergraduate engineering degree (B.Tech equivalent) was completed at UIET, CSJM University Campus.\n\nWith over 10 years of teaching experience as an Assistant Professor and Teaching Fellow, along with 3 years of industry experience at Tata and Reliance in team management and supervision, I bring a strong combination of academic grounding and industrial exposure.",
-    "photo": "faculty/dr-gyan-prabhakar/photo.jpg?v=1796382463025",
+    "intro": "Academic professional with 17.5+ years of combined teaching (12 years) and industry (3 years) experience. Ph.D. \nand M.Tech. holder specializing in VLSI Design and Analog/Digital Circuits, from AKTU Lucknow and Panjab \nUniversity respectively. Active researcher with 11 peer-reviewed publications (Scopus Q1-Q4, ESCI/SCIE, Springer \nbook chapters), 3 design patents, and 2 authored/co-authored books. Proven record in laboratory establishment, \ncurriculum design (NEP 2020), examination coordination, and student mentorship.",
+    "photo": "faculty/dr-gyan-prabhakar/photo.jpg?v=1796382551422",
     "updated": "2026-12-04"
   },
   {
