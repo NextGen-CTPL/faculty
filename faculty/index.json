@@ -410,6 +410,21 @@
     "updated": "2026-12-04"
   },
   {
+    "slug": "nitish-kumar",
+    "name": "Nitish Kumar",
+    "designation": "Assistant Professor",
+    "department": "Computer Science and Applications",
+    "degrees": [
+      "MCA, Lovely Professional University Punjab"
+    ],
+    "experience": [
+      "Vivekananda Global University, Jaipur (2026–Present)"
+    ],
+    "intro": "I am an academician and computer science professional with a strong interest in Artificial Intelligence, Machine Learning, Data Science, and emerging technologies. I am currently working as an Assistant Professor at Vivekananda Global University (VGU), Jaipur, Rajasthan.\n\nI hold a Master of Computer Applications (MCA) from Lovely Professional University and a Bachelor of Computer Applications (BCA) from Babasaheb Bhimrao Ambedkar Bihar University. My technical expertise includes Java, DSA, JavaScript, PHP, React.js, Next.js, Node.js, and database management.\n\nI am passionate about teaching, research, continuous learning, and developing innovative technology-driven solutions. My achievements include qualifying Bihar STET 2025 and publishing a patent.",
+    "photo": "faculty/nitish-kumar/photo.jpg?v=1796379039245",
+    "updated": "2026-12-04"
+  },
+  {
     "slug": "dr-pragya",
     "name": "Dr. Pragya",
     "designation": "Assistant Professor",
