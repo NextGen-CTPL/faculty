@@ -1,0 +1,17 @@
+{
+  "slug": "yash-rathi",
+  "name": "Yash Rathi",
+  "designation": "Assistant Prrofessor",
+  "department": "Computer Science Application",
+  "degrees": [
+    "MCA-AI",
+    "BCA"
+  ],
+  "experience": [
+    "Assistant Professor, Vivekanand Global University, 6 July 2026 to Present",
+    "Associate Analyst, Deloitte USI, 16 August 2022 to 05 August 2024"
+  ],
+  "intro": "I am an Assistant Professor at Vivekanand Global University with an academic background in Computer Applications and Artificial Intelligence, complemented by over two years of industry experience at Deloitte USI as a QA Test Engineer. My teaching interests include Artificial Intelligence, Software Engineering, Software Testing, Programming, and emerging technologies. My research interests focus on Artificial Intelligence applications, Generative AI, intelligent automation, multi-agent systems, and software quality engineering. I am passionate about combining practical industry knowledge with academic learning, encouraging hands-on problem-solving, innovation, and continuous learning among students.",
+  "photo": "faculty/yash-rathi/photo.jpg?v=1796466333110",
+  "updated": "2026-12-05"
+}
