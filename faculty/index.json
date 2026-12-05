@@ -461,6 +461,21 @@
     "updated": "2026-12-04"
   },
   {
+    "slug": "ms-anchal-saraswat",
+    "name": "Ms Anchal Saraswat",
+    "designation": "Assistant Professor",
+    "department": "Computer Science & Applications",
+    "degrees": [
+      "MCA in AI & DS (2025)"
+    ],
+    "experience": [
+      "Assistant Professor, Vivekananda Global University - 2025 to Present"
+    ],
+    "intro": "An Assistant Professor in Computer Applications with a keen interest in teaching and student mentoring. Teaching and research interests include Artificial Intelligence, Data Science, Machine Learning, Deep Learning, Natural Language Processing, and Data Analytics.",
+    "photo": "faculty/ms-anchal-saraswat/photo.jpg?v=1796457149205",
+    "updated": "2026-12-05"
+  },
+  {
     "slug": "ms-ridhima",
     "name": "Ms Ridhima",
     "designation": "Assistant Professor",
