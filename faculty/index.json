@@ -296,6 +296,26 @@
     "updated": "2026-12-04"
   },
   {
+    "slug": "dr-kritika-sharma",
+    "name": "Dr kritika Sharma",
+    "designation": "Assistant professor",
+    "department": "CDOE",
+    "degrees": [
+      "Ph.D in  Mass communication",
+      "Master's in journalism and mass communication",
+      "Bachelors in journalism and mass communication"
+    ],
+    "experience": [
+      "Assistant professor, Vivekananda Global University,April  2020 to present",
+      "Guest faculty, Banasthali vidyapith June 2024-2025",
+      "Guest faculty, Amity University Jaipur,2021 to March2024",
+      "Faculty of journalism and mass in Rajendra Prasad Institute of technology,Nawada, Bihar ,2018 -2020"
+    ],
+    "intro": "My research interests lie in the evolving landscape of mass communication, particularly the impact of digital media and OTT platforms on Indian society. I am interested in examining OTT platform regulation in India, including freedom of expression, content censorship, digital governance, media ethics, and the balance between creative freedom and public accountability.\nMy teaching interests focus on mass communication, media studies, digital journalism, and emerging media technologies. I believe in a student-centred and practical approach to teaching, encouraging critical thinking, creativity, and analytical skills. I aim to bridge the gap between theoretical knowledge and industry practices while helping students understand the evolving media landscape.",
+    "photo": "faculty/dr-kritika-sharma/photo.jpg?v=1796464709010",
+    "updated": "2026-12-05"
+  },
+  {
     "slug": "kritika-tripathi",
     "name": "Kritika Tripathi",
     "designation": "Assistant Professor",
