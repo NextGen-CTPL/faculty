@@ -4,9 +4,7 @@
   "designation": "Assistant Professor",
   "department": "CSA",
   "degrees": [
-    "M.Tech. in Cyber Security",
-    "Jamia Hamdard University, New Delhi",
-    "B.Tech in Computer Science and Engineering",
+    "M.Tech. in Cyber Security Jamia Hamdard University, New Delhi B.Tech in Computer Science and Engineering",
     "Teerthanker Mahaveer University (TMU), Moradabad"
   ],
   "experience": [
@@ -15,6 +13,6 @@
     "2 Years as Computer Science Teacher"
   ],
   "intro": "I am an Assistant Professor in the Department of Computer Science and Application at Vivekananda Global University, Jaipur. I hold an M.Tech degree in Computer Science. My areas of specialization Cyber Security and interest include Cloud Computing, , , Cybersecurity, and . I am passionate about teaching, research, and exploring emerging technologies. I aim to enhance students' technical knowledge, practical skills, and problem-solving abilities through effective teaching and continuous learning.",
-  "photo": "faculty/ms-arshi-fariya/photo.jpg?v=1796463152378",
+  "photo": "faculty/ms-arshi-fariya/photo.jpg?v=1796463330189",
   "updated": "2026-12-05"
 }
