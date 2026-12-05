@@ -1,0 +1,18 @@
+{
+  "slug": "dr-ravi-agarwal",
+  "name": "Dr Ravi Agarwal",
+  "designation": "Associate Professor",
+  "department": "Computer Science and Applications",
+  "degrees": [
+    "Ph.D. (2017)",
+    "M.Tech. (2012)",
+    "B.Tech. (2010)"
+  ],
+  "experience": [
+    "Associate Professor, VGU - 2026 to Present",
+    "Associate Professor, Poornima University - 2025 to 2026"
+  ],
+  "intro": "My teaching and research interests focus on Artificial Neural Networks, and Predictive Modelling. My teaching interests also include Data Structures and Algorithms, Database Management Systems, Operating Systems, and Software Engineering. I believe in a student-centric, outcome-based, and practical teaching approach that integrates conceptual learning, hands-on programming, real-world case studies, and project-based learning to foster analytical thinking, innovation, and research aptitude among students.",
+  "photo": "faculty/dr-ravi-agarwal/photo.jpg?v=1796448964589",
+  "updated": "2026-12-05"
+}
