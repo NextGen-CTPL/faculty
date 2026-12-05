@@ -859,6 +859,19 @@
     "updated": "2026-12-05"
   },
   {
+    "slug": "sanchit",
+    "name": "Sanchit",
+    "designation": "Assistant professor",
+    "department": "Computer science and application",
+    "degrees": [
+      "MCA (2026)"
+    ],
+    "experience": [],
+    "intro": "A dedicated and enthusiastic faculty member with expertise in Computer Science and emerging technologies. Skilled in delivering technical concepts, developing learning materials, mentoring students, and promoting practical, industry-oriented learning.",
+    "photo": "faculty/sanchit/photo.jpg?v=1796456539625",
+    "updated": "2026-12-05"
+  },
+  {
     "slug": "dr-sandeep-kumar",
     "name": "Dr. SANDEEP KUMAR",
     "designation": "Associate Professor",
