@@ -1311,6 +1311,32 @@
     "updated": "2026-12-04"
   },
   {
+    "slug": "sneha-dattatreya",
+    "name": "Sneha Dattatreya",
+    "designation": "Assistant Professor",
+    "department": "Computer Acience and Application",
+    "degrees": [
+      "PhD (Thesis Submitted)",
+      "M.tech (2016)"
+    ],
+    "experience": [
+      "RESEARCH EXPERIENCE:",
+      "May 2020 – Aug 2020  Worked as Content Writer in Sample Assignments.",
+      "Jan 2017 – Jul 2017\t\tWorked as a Project Engineer in a UNILEVER sponsored project “Fabrication of Slippery Surfaces” at IIT Kanpur.",
+      "Mar 2016 – Dec 2016  Worked as a Project Engineer in a BHEL sponsored project “Feasibility Study on the Development of Hydrophobic Coating Materials for Minimization of Steam Turbine Blade Erosion Due to Droplet Impact” at IIT Kanpur.",
+      "Jan 2015 – Jul 2015\tFabricated superhydrophobic and superoleophobic textiles as M. Tech Thesis student in the Department of Physics, IITKanpur.",
+      "TEACHING EXPERIENCE:",
+      "Dec 2026 – till date\tTeaching Machine Learning, AI and ML in Climate Change, Computer Networks, and Leadership Skills and Management as an Assistant Professor in VGU, Jaipur.",
+      "Aug 2020 – Dec 2020\tTaught Physics in Digiversal online Classes.",
+      "Sep 2018 – Dec 2019\tWorked as an Assistant Professor in Bal Krishna Institute of",
+      "Technology, Kota.",
+      "Nov 2015 – Feb 2016\tTaught Physics and Chemistry in Career Point Limited to IIT-JEE aspirants"
+    ],
+    "intro": "I am an academic professional teaching Machine Learning, Deep Learning and a Ph.D. research background in Advanced Sensing Technology for Soil NPK Detection. My research interests include sensor technology, machine learning, deep learning, IoT, and intelligent sensing systems. I am passionate about teaching, research, and innovation, with a keen interest in applying emerging technologies to solve real-world problems. I strive to create an engaging learning environment while contributing to academic development and interdisciplinary research.",
+    "photo": "",
+    "updated": "2026-12-05"
+  },
+  {
     "slug": "dr-surendra-singh-dua",
     "name": "Dr. Surendra Singh Dua",
     "designation": "Assistant Professor",
