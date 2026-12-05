@@ -1,0 +1,15 @@
+{
+  "slug": "mohit-kumar-jain",
+  "name": "Mohit kumar Jain",
+  "designation": "Assistant Professsor",
+  "department": "CDOE",
+  "degrees": [
+    "M.Tech in Comuter Science and Engineering, MNIT Jaipur (2024)"
+  ],
+  "experience": [
+    "Assistant Professor, Vivekananda Global University Jaipur - Jan 2025 to present"
+  ],
+  "intro": "Mohit Kumar Jain teaches programming and computer science at Vivekananda Global University, Jaipur, where he has been an Assistant Professor since January 2025. He also coordinates the university's MCA programme in its online and distance learning modes. That work covers live lectures, studio recordings and guiding students through their final-year projects up to the viva.\nHis interest in teaching started at MNIT Jaipur, where he worked as a Teaching Assistant in programming and networking labs while doing his M.Tech in Computer Science and Engineering, he worked as a Teaching Assistant in programming and networking labs. Before that, he earned his B.Tech in Information Technology from Government Engineering College, Bikaner, and he qualified GATE (CS) in 2021 and 2022.\nHis research looks at how to make intelligent systems more trustworthy. One paper proposes a framework that protects IoT networks from on-off attacks. It was published in the COMPUTATIA 2026 proceedings. Another paper uses mutation testing to find inputs where deep neural networks are fragile, and it has been accepted at IEEE ICICCC-2026.",
+  "photo": "faculty/mohit-kumar-jain/photo.jpg?v=1796465185849",
+  "updated": "2026-12-05"
+}
