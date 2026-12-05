@@ -1258,6 +1258,24 @@
     "updated": "2026-12-04"
   },
   {
+    "slug": "shaifali-khandelwal",
+    "name": "Shaifali Khandelwal",
+    "designation": "Assistant professor",
+    "department": "CDOE",
+    "degrees": [
+      "Masters of computer Application(2015)",
+      "BCA(2012)"
+    ],
+    "experience": [
+      "Assistant professor in VGU (2026- current)",
+      "Assistant professor in jecrc university ( 2024-2026)",
+      "Assistant professor in poornima Institute of technology (2022-2024)"
+    ],
+    "intro": "I have experience teaching in Java, C++ and Data Structure, and my research primarily focuses on IoT and Blockchain.",
+    "photo": "faculty/shaifali-khandelwal/photo.jpg?v=1796462878995",
+    "updated": "2026-12-05"
+  },
+  {
     "slug": "dr-shish-dubey",
     "name": "Dr. Shish Dubey",
     "designation": "Assistant Professor",
