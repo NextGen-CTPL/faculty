@@ -358,6 +358,25 @@
     "updated": "2026-12-04"
   },
   {
+    "slug": "mr-shivanshu-gautam",
+    "name": "Mr. Shivanshu Gautam",
+    "designation": "Assistant Professor",
+    "department": "Computer Science & Applications",
+    "degrees": [
+      "M.Tech Computer Science Engineering",
+      "B.E. Information Technology Engineering"
+    ],
+    "experience": [
+      "Assistant Professor, Vivekananda Global University, Jaipur : 2025 - Present",
+      "Assistant Professor, Poddar International College, Jaipur : 2023 - 2025",
+      "Assistant Professor, JECRC University, Jaipur , 2021-2022 (Dec)",
+      "Assistant Professor, Jaipur National University, Jaipur 2013 - 2021"
+    ],
+    "intro": "Experienced Assistant Professor Of Computer Science with a demonstrated history of working in the higher education industry. Skilled in Microsoft Word, PHP, Java, .NET Framework, and HTML. Strong education professional with a B.Tech(CSE), Master of Computer Applications (MCA) and M.Tech (CSE) focused at Vivekananda Global University, JAIPUR.",
+    "photo": "faculty/mr-shivanshu-gautam/photo.jpg?v=1796457195330",
+    "updated": "2026-12-05"
+  },
+  {
     "slug": "mr-shubham-chauhan",
     "name": "Mr. Shubham Chauhan",
     "designation": "Assistant Professor",
