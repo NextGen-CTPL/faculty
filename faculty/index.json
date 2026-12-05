@@ -1287,6 +1287,27 @@
     "updated": "2026-12-04"
   },
   {
+    "slug": "vivek-saxena",
+    "name": "Vivek Saxena",
+    "designation": "Assistant Professor",
+    "department": "Computer Science & Applications",
+    "degrees": [
+      "Ph.D. Scholar in Artificial Intelligence"
+    ],
+    "experience": [
+      "Assistant Professor, Vivekananda Global University, Jaipur — Sep 2025 to Present",
+      "Trainer & Program Coordinator, Edunet Foundation (NSTI Jaipur & Jodhpur) — Dec 2024 to Sep 2025",
+      "Assistant Professor, JECRC University, Jaipur — Aug 2024 to Dec 2024",
+      "Internship Mentor & AI Developer, Infique AI Services Pvt. Ltd. — Apr 2022 to Jul 2024",
+      "Assistant Professor, Poornima University, Jaipur — Jul 2021 to Mar 2022",
+      "Assistant Professor, Shekhawati Engineering College, Sikar — Oct 2018 to Jul 2021",
+      "Assistant Professor (Computer Science), Vaish P.G. College, Bhiwani — Mar 2014 to Sep 2018"
+    ],
+    "intro": "With over 11 years of academic experience, my teaching interests lie in Artificial Intelligence, Machine Learning, Deep Learning, Data Science, Python Programming, Database Management Systems, and Generative AI. I am committed to creating experiential learning environments that bridge theoretical concepts with real-world applications through hands-on projects, research activities, and industry-oriented problem solving.\n\nMy research interests focus on Artificial Intelligence, Educational AI, Machine Learning Applications, Learning Analytics, Intelligent Tutoring Systems, AI-assisted Software Engineering, and Data-Driven Decision Making. I am particularly interested in developing AI-enabled systems that enhance teaching, learning, learner assessment, and student support while addressing real-world challenges through innovative and impactful AI solutions.",
+    "photo": "faculty/vivek-saxena/photo.jpg?v=1796458215107",
+    "updated": "2026-12-05"
+  },
+  {
     "slug": "yagya-dutt",
     "name": "Yagya Dutt",
     "designation": "Assistant Professor",
