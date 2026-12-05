@@ -1087,6 +1087,19 @@
     "updated": "2026-12-04"
   },
   {
+    "slug": "shradda-bharti",
+    "name": "Shradda bharti",
+    "designation": "Assistant professor",
+    "department": "computer science and applications",
+    "degrees": [
+      "Master of Computer Applications (MCA), Lovely Professional University (LPU), 2026"
+    ],
+    "experience": [],
+    "intro": "I am Shradda Bharti, an Assistant Professor in the Department of Computer Science and Applications. I hold an MCA degree from Lovely Professional University. My areas of interest include Artificial Intelligence, Machine Learning, Generative AI, Flutter and Cross-Platform App Development, Cloud Computing, Internet of Things (IoT), Data Science, and emerging technologies. I am particularly interested in exploring the latest technological advancements, developing innovative solutions, and connecting theoretical knowledge with real-world applications through practical and research-oriented learning.",
+    "photo": "faculty/shradda-bharti/photo.jpg?v=1796457207087",
+    "updated": "2026-12-05"
+  },
+  {
     "slug": "dr-shubham-sharma",
     "name": "Dr. Shubham Sharma",
     "designation": "Assistant Professor",
