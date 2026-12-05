@@ -1058,5 +1058,26 @@
     "intro": "Computer Science professional with an MCA degree and experience in teaching, Linux administration, DevOps, cloud computing, and data analysis. Currently working as an Assistant Professor at APG Shimla University. Skilled in Python, C, C++, SQL, Linux, AWS, and web application deployment, with a strong interest in technology, programming.",
     "photo": "faculty/yagya-dutt/photo.jpg?v=1796377743104",
     "updated": "2026-12-04"
+  },
+  {
+    "slug": "dr-yasir-ahmed",
+    "name": "Dr. Yasir Ahmed",
+    "designation": "Assistant Professor",
+    "department": "Journalism and Mass Communication",
+    "degrees": [
+      "Ph.D. in Journalism and Mass Communication, Lovely Professional University, 2021–2025",
+      "M.A. in Journalism and Mass Communication, Chandigarh University, 2019",
+      "B.A. in Mass Communication and Multimedia Production, University of Kashmir, 2017"
+    ],
+    "experience": [
+      "Assistant Professor, Department of Journalism and Mass Communication, Vivekananda Global University, Jaipur — April 2026 to Present",
+      "Research and Development (R&D) Coordinator, Department of Journalism and Mass Communication, Vivekananda Global University, Jaipur — September 2026 to Present",
+      "Intern Reporter, The Indian Express, Chandigarh — Two-month internship",
+      "Contributor, Rising Kashmir and The News Now",
+      "Columnist, Daily Jammu Jottings — \"Close Encounter of the Third Kind\""
+    ],
+    "intro": "Dr. Yasir Ahmed is an Assistant Professor in the Department of Journalism and Mass Communication at Vivekananda Global University, Jaipur, and serves as the Research and Development (R&D) Coordinator. He holds a Ph.D. in Journalism and Mass Communication, with research interests in post-truth, political communication, selective exposure, media discourse, gender representation, and artificial intelligence in journalism. He has authored several peer-reviewed research publications and Scopus-indexed book chapters with international publishers, including Wiley, Taylor & Francis, and IGI Global. His academic and research expertise includes media research, survey methodology, content analysis, discourse analysis, and AI applications in journalism.",
+    "photo": "faculty/dr-yasir-ahmed/photo.jpg?v=1796456721494",
+    "updated": "2026-12-05"
   }
 ]
