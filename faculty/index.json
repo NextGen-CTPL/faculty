@@ -21,6 +21,21 @@
     "updated": "2026-12-04"
   },
   {
+    "slug": "aarushi-kaushik",
+    "name": "Aarushi Kaushik",
+    "designation": "Assistant Professor",
+    "department": "Computer Science and Application",
+    "degrees": [
+      "M.tech in Computer Science and Engineering in 2025"
+    ],
+    "experience": [
+      "Assistant Professor,VGU, 2025 to present."
+    ],
+    "intro": "Assistant Professor with strengths in C, Java, and DBMS teaching, online instruction. M. T ech graduate with prior industry experience in WordPress and web development. Skilled in explaining technical concepts clearly, supporting academic quality, and guiding students through practical learning.",
+    "photo": "faculty/aarushi-kaushik/photo.jpg?v=1796462813798",
+    "updated": "2026-12-05"
+  },
+  {
     "slug": "ajay-choudhary",
     "name": "Ajay choudhary",
     "designation": "Assistant Professor",
