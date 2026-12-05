@@ -183,6 +183,21 @@
     "updated": "2026-12-04"
   },
   {
+    "slug": "gautam-gunjan",
+    "name": "Gautam Gunjan",
+    "designation": "ASSISTANT PROFESSOR",
+    "department": "COMPUTER SCIENCE AND APPLICATIONS",
+    "degrees": [
+      "M.Tech in Thermal Engineering 2013"
+    ],
+    "experience": [
+      "Assistant Professor 2008 to 2026 GIT JAIPUR"
+    ],
+    "intro": "My teaching and research interests lie in the field of Thermal Engineering, with a particular focus on Thermodynamics, Heat Transfer, Fluid Mechanics, and Energy Systems. I am committed to delivering quality education by integrating theoretical concepts with practical engineering applications and innovative teaching methodologies. My research interests include thermal system optimization, energy efficiency, renewable energy technologies, and sustainable engineering solutions. I aim to contribute to academic excellence and technological advancement through interdisciplinary research, innovation, and student mentorship.",
+    "photo": "faculty/gautam-gunjan/photo.jpg?v=1796453644824",
+    "updated": "2026-12-05"
+  },
+  {
     "slug": "dr-gyan-prabhakar",
     "name": "Dr Gyan Prabhakar",
     "designation": "Associate Professor",
