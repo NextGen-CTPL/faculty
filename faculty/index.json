@@ -895,6 +895,21 @@
     "updated": "2026-12-05"
   },
   {
+    "slug": "rishav-raj-pandey",
+    "name": "Rishav Raj Pandey",
+    "designation": "Assistant Professor",
+    "department": "Computer Application",
+    "degrees": [
+      "MCA In Data Science"
+    ],
+    "experience": [
+      "Assistant Professor, VGU - JULY, 2026 To Present"
+    ],
+    "intro": "MCA postgraduate with a strong interest in Computer Science, Data Science, and emerging technologies. Skilled in Java, Python, SQL, Spring Boot, and Machine Learning, with hands-on experience in software development and data analytics. Passionate about teaching, mentoring students, solving real-world problems, and continuously learning new technologies. Focused on combining technical expertise with academic excellence and professional growth.",
+    "photo": "faculty/rishav-raj-pandey/photo.jpg?v=1796457152325",
+    "updated": "2026-12-05"
+  },
+  {
     "slug": "rocky-smith",
     "name": "Rocky Smith",
     "designation": "VP",
