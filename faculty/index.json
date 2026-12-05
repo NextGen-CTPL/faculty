@@ -439,6 +439,21 @@
     "updated": "2026-12-05"
   },
   {
+    "slug": "mr-mukesh-tiwari",
+    "name": "Mr. Mukesh Tiwari",
+    "designation": "Assistant Professor",
+    "department": "Computer Science and Application",
+    "degrees": [
+      "MCA from Shoolini University (2024)"
+    ],
+    "experience": [
+      "Assistant Professor at VGU, Dec 2025 to Present"
+    ],
+    "intro": "Academician, researcher, and IoT innovator specializing in secure computing, embedded systems, and the Internet of Things (IoT). Experience spans university teaching, government-funded research, and technology innovation. Currently serving as Assistant Professor at Vivekananda Global University and Coordinator of the Industry Institute Interaction Cell (IIIC), driving academic-industry partnerships and research collaborations. Former Project Associate at IIT Roorkee on a Government of India-funded research initiative focused on intelligent and secure IoT-based smart agriculture systems. Inventor/co-inventor on multiple patent applications in vehicular safety, environmental monitoring, and AIoT systems. Certified in cybersecurity, machine learning, and data science, and accredited as an AWS Academy Educator.",
+    "photo": "faculty/mr-mukesh-tiwari/photo.jpg?v=1796463490077",
+    "updated": "2026-12-05"
+  },
+  {
     "slug": "mr-nikhil-chaube",
     "name": "Mr. Nikhil Chaube",
     "designation": "Assistant Professor",
