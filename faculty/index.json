@@ -909,6 +909,28 @@
     "updated": "2026-12-04"
   },
   {
+    "slug": "dr-shubham-sharma",
+    "name": "Dr. Shubham Sharma",
+    "designation": "Assistant Professor",
+    "department": "Computer Science",
+    "degrees": [
+      "PHD in Computer Science (2026) - Jyoti Vidhyapeeth Women`s University",
+      "Masters of Computer Application (MCA)(2021) - Jaipur National University",
+      "Bachelor of Computer Application (BCA)(2019) - SS Jain Subodh Autonomous College"
+    ],
+    "experience": [
+      "Assistant Professor, Vivekananda Global University - 2025 - Present",
+      "Assistant Professor, Apex University - 2 Years",
+      "Assistant Professor, IPS College - 1 Year",
+      "Software Engineer, Girnarsoft - 4 Months",
+      "Website Developer, The Trend Marketers - 1 Year",
+      "WordPress Developer, CodeViner - 1 Year"
+    ],
+    "intro": "Dr. Shubham Sharma is an Assistant Professor, Web Developer, researcher, and technology enthusiast with expertise in Computer Science, Artificial Intelligence, Web Development, and Digital Marketing. He has strong teaching experience across BCA, MCA, BBA, and MBA programmes, with a strong focus on practical, industry-oriented learning.\n\nHe holds a Ph.D. in addition to an MCA and BCA. His professional interests include Artificial Intelligence, Machine Learning, emerging technologies, and innovative approaches to education. He has published and presented research papers in reputed journals and international conferences, including Scopus-indexed publications. He is also the holder of two patents, reflecting his commitment to innovation and technological advancement.\n\nHe has received several academic recognitions, including the Best Faculty Award and certificates of appreciation for his contributions to teaching and student development.\n\nPassionate about research, innovation, and lifelong learning, Dr. Shubham Sharma strives to bridge the gap between academic knowledge and real-world technological applications.",
+    "photo": "",
+    "updated": "2026-12-05"
+  },
+  {
     "slug": "siddharth-jain",
     "name": "Siddharth Jain",
     "designation": "Assistant Professor",
