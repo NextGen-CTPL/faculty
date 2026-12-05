@@ -21,6 +21,24 @@
     "updated": "2026-12-04"
   },
   {
+    "slug": "ajay-choudhary",
+    "name": "Ajay choudhary",
+    "designation": "Assistant Professor",
+    "department": "Computer Science and Applications",
+    "degrees": [
+      "PhD Pursuing - RTU, MCA – Savitribai Phule Pune University (2014-2017) BCA – Rajasthan University (2011-2014), Senior Secondary (PCM), Advanced Certification: IIHT Bangalore, Industrial Training – Zensar Technologies"
+    ],
+    "experience": [
+      "Sept 2025 – Present: Assistant Professor, in Department of Master of Computer Application , VGU Jaipur",
+      "Aug 2025 – Sept 2025: HoD, Computer Science, Saraswati Group of Colleges, Mohali",
+      "Aug 2024 – July 2025: HoD-Assistant Professor, CSE, Bahra University",
+      "July 2023 – Aug 2024: Assistant Professor & Program"
+    ],
+    "intro": "Mr. Ajay Kumar is an Assistant Professor and Program Coordinator in Department of Master of Computer Application at Vivekananda Global University, Jaipur, with extensive experience in academic delivery, curriculum design, and digital learning systems. He holds expertise in AI, Cybersecurity, RPA, Operating Systems, and Cloud Technologies. He has served in various academic and administrative roles, managed IT infrastructure, mentored students, and contributed to research in emerging technologies. Ajay Kumar has multiple research publications, book chapters, and patents (Indian & German) to his credit.",
+    "photo": "faculty/ajay-choudhary/photo.jpg?v=1796444866529",
+    "updated": "2026-12-05"
+  },
+  {
     "slug": "ajay-kumar",
     "name": "Ajay Kumar",
     "designation": "Assistant Professor",
