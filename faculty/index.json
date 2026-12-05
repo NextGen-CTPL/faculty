@@ -268,6 +268,23 @@
     "updated": "2026-12-04"
   },
   {
+    "slug": "kritika-tripathi",
+    "name": "Kritika Tripathi",
+    "designation": "Assistant Professor",
+    "department": "Computer Science",
+    "degrees": [
+      "MCA in CSA(2018)"
+    ],
+    "experience": [
+      "Assistant Professor in Present  Vivekanand Global University",
+      "Assistant Professor in Jaipur National University(Jan 2026 to July 2026)",
+      "Assistant Professor in RNB Global University(Jan 2025 to Jan 2026)"
+    ],
+    "intro": "A dedicated and enthusiastic faculty member in the Department of Computer Science and Applications (CSA), with an interest in Computer Science, Programming, Data Science, and Machine Learning. Passionate about delivering quality education through innovative teaching methodologies, practical learning, and student-centered approaches. Committed to academic excellence, continuous professional development, and nurturing students' technical and problem-solving skills.",
+    "photo": "faculty/kritika-tripathi/photo.jpg?v=1796457386918",
+    "updated": "2026-12-05"
+  },
+  {
     "slug": "dr-lucky-parashar",
     "name": "Dr. Lucky Parashar",
     "designation": "Assistant Professor",
