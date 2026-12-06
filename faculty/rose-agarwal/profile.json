@@ -1,0 +1,19 @@
+{
+  "slug": "rose-agarwal",
+  "name": "Rose Agarwal",
+  "designation": "Assistant Professor",
+  "department": "COMPUTER SCIENCE AND APPLICATIONS",
+  "degrees": [
+    "UGC NET in Computer Science and Applications",
+    "Master's in Computer Science and Applications",
+    "Bachelor's in Computer Science and Applications"
+  ],
+  "experience": [
+    "Educator, Class24 - February 2025-June 2026",
+    "Guest Faculty , University Maharani College, August 2024- January 2025",
+    "Junior Associate, Celebal Technologies - October 2023 -July 2024"
+  ],
+  "intro": "Computer Science Educator and Data Science professional with an MCA and BCA, UGC NET qualification, and overall, 3 \nyears of experience across higher education, competitive-exam training, and industry data science. Experienced in \nteaching Operating Systems, DBMS, Computer Organization & Architecture, Computer Networks, Data Structures & \nAlgorithms, C++, and Data Communication & Networking. Industry experience includes Python-based data analysis, \ndata cleaning, visualization, synthetic data generation, and machine learning. Strong blend of teaching, technical, \nanalytical, and mentoring skills",
+  "photo": "faculty/rose-agarwal/photo.jpg?v=1796546407580",
+  "updated": "2026-12-06"
+}
