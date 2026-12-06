@@ -1,0 +1,16 @@
+{
+  "slug": "vishal-kumar",
+  "name": "Vishal Kumar",
+  "designation": "Assistant Professor",
+  "department": "Computer Science and Applications",
+  "degrees": [
+    "Master of Computer Applications (MCA) - 2026",
+    "Bachelor of Computer Applications (BCA) - 2023"
+  ],
+  "experience": [
+    "Assistant Professor, Vivekananda Global University, Jaipur (September 2026 to Present)"
+  ],
+  "intro": "I am a Computer Science professional currently working as an Assistant Professor at Vivekananda Global University (VGU), Jaipur, Rajasthan.\n\nI hold a Master of Computer Applications (MCA) from Graphic Era Deemed to be University, Dehradun, and a Bachelor of Computer Applications (BCA). My technical expertise includes C, Java, Data Structures and Algorithms, MySQL, Operating System and Web Technologies.\n\nI am passionate about teaching, mentoring students, continuous learning, and exploring innovative technology-driven solutions.",
+  "photo": "faculty/vishal-kumar/photo.jpg?v=1796541153745",
+  "updated": "2026-12-06"
+}
