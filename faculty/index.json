@@ -353,6 +353,19 @@
     "updated": "2026-12-05"
   },
   {
+    "slug": "lovely-suman",
+    "name": "Lovely Suman",
+    "designation": "Assistant professor",
+    "department": "CSA",
+    "degrees": [
+      "M tech in Data science and Analytics (2026)"
+    ],
+    "experience": [],
+    "intro": "Interested in creating an interactive learning environment that encourages curiosity, creativity, and continuous learning.\nCommitted to connecting theoretical knowledge with real-world applications.\nResearch Interests",
+    "photo": "faculty/lovely-suman/photo.jpg?v=1796532525834",
+    "updated": "2026-12-06"
+  },
+  {
     "slug": "dr-lucky-parashar",
     "name": "Dr. Lucky Parashar",
     "designation": "Assistant Professor",
